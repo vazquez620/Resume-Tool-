@@ -1,0 +1,8 @@
+node_modules/
+.env
+database.db
+dist/
+client/dist/
+*.db-shm
+*.db-wal
+.DS_Store
